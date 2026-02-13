@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+h1,h2,h3,h4,h5,h6{
+      font-family: "Noto Serif", serif;
+}
+
+p {
+font-family: "Roboto", sans-serif;
+}
+
+
+@theme { 
+--color-primary:#039D95;
+--color-secondary:#fdebc6;
+--color-green:#cce7e2;
+--color-pink:#fce7ee;
+--color-gray:#faf7f0;
+--color-black:#0d1615;
+--color-green:#458e89;
+}
+
+body{
+   background-color: var(--color-gray);
+}
+
+
+.spacing { 
+  padding: 70px 0;
+}
+
+@media screen and (max-width:768px){
+  .spacing{
+    padding:30px 0;
+  }
+}
