@@ -7,10 +7,10 @@ const AwardSection = () => {
     <div className="max-w-screen spacing">
       <div className="container mx-auto px-8">
         <h1 className="mb-8 text-center">
-          <span className="block md:text-8xl text-4xl text-black font-bold">
+          <span className="block md:text-6xl text-3xl text-black font-bold">
             Award-winning
           </span>
-          <span className="md:text-4xl text-xl">Online Courses & Diploma</span>
+          <span className="md:text-2xl text-xl">Online Courses & Diploma</span>
         </h1>
 
         <div className="grid justify-center gap-x-2 gap-y-4 md:grid-cols-3 grid-cols-1 flex-wrap">

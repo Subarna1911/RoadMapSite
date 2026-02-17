@@ -7,13 +7,12 @@ const Banner = () => {
       className="relative w-full min-h-screen bg-cover bg-center bg-no-repeat flex items-center text-white"
       style={{ backgroundImage: `url(${banner})` }}
     >
-      {/* Overlay */}
-      <div className="absolute inset-0 bg-black/50"></div>
+     
 
-      <div className="relative container mx-auto px-6 md:px-8">
-        <div className="max-w-3xl space-y-6 py-16">
+      <div className="relative container mx-auto px-6 md:px-8 ">
+        <div className="max-w-3xl space-y-10">
 
-          <h1 className="text-3xl md:text-6xl font-bold leading-tight">
+          <h1 className="text-2xl md:text-4xl font-bold leading-tight">
             TRAVEL. TEACH. LEARN. GET CERTIFIED
           </h1>
 
@@ -28,7 +27,7 @@ const Banner = () => {
             
             <button
               className="flex items-center justify-center gap-2
-              bg-orange-500 hover:bg-black
+              bg-orange hover:bg-black
               text-white rounded-full
               px-6 py-3
               text-sm md:text-base

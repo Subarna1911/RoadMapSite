@@ -13,11 +13,12 @@ font-family: "Roboto", sans-serif;
 @theme { 
 --color-primary:#039D95;
 --color-secondary:#fdebc6;
---color-green:#cce7e2;
+--color-lightgreen:#cce7e2;
 --color-pink:#fce7ee;
 --color-gray:#faf7f0;
 --color-black:#0d1615;
 --color-green:#458e89;
+--color-orange:#e67529;
 }
 
 body{

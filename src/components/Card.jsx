@@ -4,7 +4,7 @@ const Card = ({ content }) => {
   const [readMore, setReadMore] = useState(false);
 
   return (
-    <div className="relative w-full max-w-sm h-[560px] rounded-3xl overflow-hidden shadow-md flex flex-col">
+    <div className="relative w-full max-w-sm h-140 rounded-3xl overflow-hidden shadow-md flex flex-col">
 
       {/* Background */}
       <img
@@ -15,10 +15,10 @@ const Card = ({ content }) => {
       <div className="absolute inset-0 bg-black/40 -z-10"></div>
 
       {/* Main Content Area */}
-      <div className="relative flex flex-col flex-grow p-8 text-white">
+      <div className="relative flex flex-col grow p-8 text-white">
 
         {/* Center Section */}
-        <div className="flex flex-col justify-center flex-grow">
+        <div className="flex flex-col justify-center grow">
 
           <div className="bg-white text-black px-3 py-1 rounded-full mb-4 inline-block">
             <p className="text-sm font-medium">{content.cap}</p>
@@ -57,9 +57,9 @@ const Card = ({ content }) => {
             <a
               key={index}
               href={btn.link}
-              className={`rounded-full w-full md:w-60 text-center px-4 py-3 font-semibold text-sm transition ${
+              className={`rounded-full w-full md:w-60 text-center px-4 py-3  text-sm transition ${
                 btn.variant === "primary"
-                  ? "bg-primary text-white hover:bg-orange-400"
+                  ? "bg-green text-white hover:bg-orange-400"
                   : "bg-gray-400 text-white hover:bg-white hover:text-black"
               }`}
             >
