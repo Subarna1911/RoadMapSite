@@ -4,6 +4,9 @@ import AwardSection from '../components/AwardSection'
 import Earn from '../components/Earn'
 import TabSection from '../components/TabSection'
 import Carasoul from '../components/Carasoul'
+import Internships from '../components/Internships'
+import Quiz from '../components/Quiz'
+import Accordian from '../components/Accordian'
 
 const MainLayout = () => {
   return (
@@ -13,6 +16,10 @@ const MainLayout = () => {
       <Earn/>
       <TabSection/>
       <Carasoul />
+      <Internships/>
+      <Quiz/>
+      <Accordian/>
+    
     </div>
   )
 }

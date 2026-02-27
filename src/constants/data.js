@@ -158,4 +158,65 @@ export const tabData = {
 ];
 
 
+// internships
+
+export const internships = [
+  {
+    tilte:"Teach in South Korea",
+    des:"avg pay 343",
+    img:adv,
+  },
+
+  {
+    tilte:"Teach in South Korea",
+    des:"avg pay 343",
+    img:digital,
+  },
+  {
+    tilte:"Teach in India",
+    des:"avg pay 343",
+    img:adv2,
+  },
+  {
+    tilte:"Teach in South Korea",
+    des:"avg pay 343",
+    img:edcu,
+  },
+   {
+    tilte:"Teach in South Korea",
+    des:"avg pay 343",
+    img:adv,
+  },
+
+  {
+    tilte:"Teach in South Korea",
+    des:"avg pay 343",
+    img:digital,
+  },
+   {
+    tilte:"Teach in South Korea",
+    des:"avg pay 343",
+    img:adv,
+  },
+
+  {
+    tilte:"Teach in South Korea",
+    des:"avg pay 343",
+    img:digital,
+  },
+   {
+    tilte:"Teach in South Korea",
+    des:"avg pay 343",
+    img:adv,
+  },
+
+  {
+    tilte:"Teach in South Korea",
+    des:"avg pay 343",
+    img:digital,
+  },
+]
+
+
+
 
